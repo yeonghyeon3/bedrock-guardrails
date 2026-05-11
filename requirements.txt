@@ -1,0 +1,4 @@
+boto3>=1.36.0
+langchain-aws>=1.2.0
+langchain-core>=1.2.0
+python-dotenv>=1.0.0
